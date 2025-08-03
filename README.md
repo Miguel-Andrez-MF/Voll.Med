@@ -15,6 +15,10 @@
 
 </div>
 
+## Descripción del Proyecto
+
+Voll.Med es una API REST completa diseñada para modernizar la gestión de clínicas médicas. Esta solución integral permite a las instituciones de salud digitalizar sus procesos administrativos, mejorando la eficiencia operativa y la experiencia tanto para el personal médico como para los pacientes.
+
 ## Características Principales
 
 - **Gestión de Médicos**: Registro, actualización, listado y eliminación lógica de médicos
